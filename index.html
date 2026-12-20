@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pour Mariama ❤️</title>
+
+<style>
+* { box-sizing:border-box; scroll-behavior:smooth; }
+
+body {
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:linear-gradient(140deg,#10233e,#59315d,#a34c70);
+ text-align:center;
+ overflow-x:hidden;
+}
+
+section {
+ min-height:100vh;
+ padding:45px 20px;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-direction:column;
+}
+
+.card {
+ width:100%;
+ max-width:430px;
+ padding:28px 20px;
+ border:1px solid #f1c4df;
+ border-radius:24px;
+ background:#251a39ed;
+ box-shadow:0 0 35px #f5b8e033;
+ overflow:hidden;
+}
+
+h1,h2 { color:#ffc9e4; }
+p { line-height:1.8; font-size:16px; }
+
+button {
+ background:#f2b8d9;
+ color:#321943;
+ padding:15px 24px;
+ border:0;
+ border-radius:30px;
+ font-weight:bold;
+ font-size:15px;
+ margin-top:20px;
+ cursor:pointer;
+}
+
+.character {
+ width:155px;
+ height:175px;
+ margin:12px auto 20px;
+}
+
+.float { animation:float 2s ease-in-out infinite; }
+.jump { animation:jump 1s ease-in-out infinite; }
+.dance { animation:dance .7s ease-in-out infinite alternate; }
+.heartBeat { animation:beat 1s infinite; }
+.wave {
+ transform-box:fill-box;
+ transform-origin:top center;
+ animation:wave 1s ease-in-out infinite alternate;
+}
+
+@keyframes float { 50% {transform:translateY(-12px);} }
+@keyframes jump { 50% {transform:translateY(-18px);} }
+@keyframes dance { to {transform:rotate(9deg) translateY(-5px);} }
+@keyframes beat { 50% {transform:scale(1.2);} }
+@keyframes wave { to {transform:rotate(-35deg);} }
+
+.star {
+ position:fixed;
+ top:-20px;
+ color:#ffe0a8;
+ animation:fall linear infinite;
+ pointer-events:none;
+ z-index:5;
+}
+@keyframes fall {
+ to {transform:translateY(110vh) rotate(360deg);}
+}
+
+.small {color:#f1c4df;font-size:13px;}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<section id="accueil">
+<div class="card">
+<svg class="character float" viewBox="0 0 160 180">
+ <circle cx="80" cy="70" r="43" fill="#e9b58e"/>
+ <path d="M38 70 Q25 12 88 20 Q130 20 122 75 Q105 35 48 48Z" fill="#302332"/>
+ <circle cx="65" cy="70" r="5" fill="#30202b"/>
+ <circle cx="95" cy="70" r="5" fill="#30202b"/>
+ <path d="M68 87 Q80 100 92 87" fill="none" stroke="#a44b68" stroke-width="3"/>
+ <path d="M48 115 Q80 95 112 115 L120 165 L40 165Z" fill="#e98fba"/>
+ <g class="wave">
+  <path d="M108 125 Q135 100 130 75" fill="none" stroke="#e9b58e" stroke-width="13" stroke-linecap="round"/>
+ </g>
+</svg>
+
+<h1>Une petite surprise...</h1>
+<p>Pour une personne qui mérite une attention particulière.</p>
+<p>Tu devines qui ? 👀</p>
+<button onclick="go('page2')">✨ Découvrir</button>
+</div>
+</section>
+
+<!-- PAGE 2 -->
+<section id="page2">
+<div class="card">
+<svg class="character jump" viewBox="0 0 160 180">
+ <circle cx="80" cy="75" r="43" fill="#b77a52"/>
+ <circle cx="48" cy="42" r="18" fill="#b77a52"/>
+ <circle cx="112" cy="42" r="18" fill="#b77a52"/>
+ <circle cx="65" cy="72" r="5" fill="#251c24"/>
+ <circle cx="95" cy="72" r="5" fill="#251c24"/>
+ <ellipse cx="80" cy="90" rx="13" ry="10" fill="#f0c8a9"/>
+ <path d="M68 99 Q80 108 92 99" stroke="#38252b" fill="none" stroke-width="3"/>
+ <path d="M48 120 Q80 100 112 120 L120 160 L40 160Z" fill="#d78cbf"/>
+</svg>
+
+<h1>MARIAMA THIAM ❤️</h1>
+<p>Ouiiii, c'est bien toi !</p>
+<p>Ma meilleure amie, une personne qui a une place spéciale dans ma vie.</p>
+<button onclick="go('page3')">La suite... 💕</button>
+</div>
+</section>
+
+<!-- PAGE 3 -->
+<section id="page3">
+<div class="card">
+<svg class="character dance" viewBox="0 0 160 180">
+ <circle cx="80" cy="65" r="38" fill="#e9b58e"/>
+ <path d="M42 65 Q30 8 90 20 Q130 25 118 70 Q105 35 55 42Z" fill="#362332"/>
+ <circle cx="66" cy="68" r="4" fill="#30202b"/>
+ <circle cx="94" cy="68" r="4" fill="#30202b"/>
+ <path d="M68 84 Q80 100 94 84" stroke="#a44b68" stroke-width="3" fill="none"/>
+ <path d="M45 110 Q80 95 115 110 L130 160 L30 160Z" fill="#f2a9c8"/>
+</svg>
+
+<h1>Une personne précieuse 🌷</h1>
+<p>Je veux que tu saches que ton amitié compte beaucoup.</p>
+<p>Les personnes comme toi ne se rencontrent pas tous les jours.</p>
+<p>Merci pour ta présence et les bons moments partagés. ❤️</p>
+<button onclick="go('page4')">Un mot de plus...</button>
+</div>
+</section>
+
+<!-- PAGE 4 -->
+<section id="page4">
+<div class="card">
+<svg class="character heartBeat" viewBox="0 0 160 180">
+ <circle cx="80" cy="65" r="40" fill="#f1c29f"/>
+ <path d="M40 65 Q40 12 100 28 Q125 42 115 75 Q95 40 48 53Z" fill="#483044"/>
+ <circle cx="65" cy="68" r="5" fill="#34212c"/>
+ <circle cx="95" cy="68" r="5" fill="#34212c"/>
+ <path d="M48 115 Q80 95 112 115 L120 165 L40 165Z" fill="#b67dd2"/>
+ <path d="M80 112 C35 70 35 130 80 145 C125 130 125 70 80 112" fill="#ef789b"/>
+</svg>
+
+<h1>Merci Mariama ❤️</h1>
+<p>Merci d'être cette amie avec qui les moments deviennent des souvenirs.</p>
+<p>J'espère que la vie t'apportera beaucoup de bonheur et de belles réussites.</p>
+<button onclick="go('page5')">La dernière surprise...</button>
+</div>
+</section>
+
+<!-- PAGE 5 -->
+<section id="page5">
+<div class="card">
+<div class="character heartBeat" style="font-size:95px;height:120px">💝</div>
+<h1>Pour longtemps...</h1>
+<p>Que notre amitié continue de grandir et que de beaux souvenirs nous attendent.</p>
+<h2>Merci d'être toi, Mariama ! ❤️</h2>
+<p class="small">Une petite attention pour une grande amie.</p>
+<button onclick="go('accueil')">↻ Recommencer</button>
+</div>
+</section>
+
+<script>
+function go(id) {
+ document.getElementById(id).scrollIntoView({
+  behavior:"smooth"
+ });
+}
+
+for(let i=0;i<45;i++){
+ let s=document.createElement("div");
+ s.className="star";
+ s.textContent="✦";
+ s.style.left=Math.random()*100+"vw";
+ s.style.animationDuration=(4+Math.random()*7)+"s";
+ s.style.animationDelay=Math.random()*5+"s";
+ s.style.fontSize=(10+Math.random()*18)+"px";
+ document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
